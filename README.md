@@ -75,6 +75,7 @@ Monitor competitor mentions and activity across social media.
 - [Brand24](https://brand24.com) - Social listening with sentiment analysis.
 - [Hootsuite](https://hootsuite.com) - Social management with monitoring features.
 - [BuzzSumo](https://buzzsumo.com) - Content research and influencer tracking.
+- [Revenue Scout](https://revenuescout.ai/product/lead-discovery) - Finds public social media conversations about buyer needs and explains why they may fit your business.
 
 ---
 
