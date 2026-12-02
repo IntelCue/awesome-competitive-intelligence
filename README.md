@@ -62,6 +62,7 @@ Analyze competitor search rankings, traffic, and content strategy.
 - [Moz](https://moz.com) - SEO tools with domain authority metrics.
 - [SE Ranking](https://seranking.com) - SEO platform with competitor tracking.
 - [Screpy](https://screpy.com/) - Technical SEO audits, rank tracking, and competitor comparison for website visibility.
+- [AI Visibility Tracker](https://ai-visibility.richexplorer.com) - Desktop app that tracks which brands ChatGPT, Claude, Gemini, Perplexity and Grok mention for chosen prompts, with share of voice against competitors.
 
 ---
 
