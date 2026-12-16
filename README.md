@@ -37,6 +37,7 @@ Full-featured competitive intelligence platforms with monitoring, analysis, and 
 - [RivalSense](https://rivalsense.co) - AI-powered competitor monitoring with weekly curated digests.
 - [Parano.ai](https://parano.ai) - AI-powered tracking of competitor product, pricing, marketing, hiring, and funding moves.
 - [Watchlist](https://watchlist-ten-gamma.vercel.app) - Automated weekly competitive intelligence: name your company and competitors and it scans Reddit, news, and GitHub for signals that matter.
+- [AnyRival](https://www.anyrival.com) - Competitor reports built from public data (search traffic estimates, pricing page history, Product Hunt launches, GitHub activity), with each figure's source and date, plus an MCP server for AI coding agents.
 
 ---
 
