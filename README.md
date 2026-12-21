@@ -48,6 +48,7 @@ Track changes to competitor websites, pricing pages, and product updates.
 - [Distill.io](https://distill.io) - Browser extension and app for page monitoring.
 - [Versionista](https://versionista.com) - Track changes across multiple pages.
 - [Fluxguard](https://fluxguard.com) - Website change monitoring for teams.
+- [Pricing Watch](https://github.com/Damfortx/agent-tools-x402/blob/main/AGENCY.md) - Compares static SaaS pricing snapshots and flags amount and billing cycle changes for manual review.
 
 ---
 
