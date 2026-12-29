@@ -75,6 +75,7 @@ Monitor competitor mentions and activity across social media.
 - [Brand24](https://brand24.com) - Social listening with sentiment analysis.
 - [Hootsuite](https://hootsuite.com) - Social management with monitoring features.
 - [BuzzSumo](https://buzzsumo.com) - Content research and influencer tracking.
+- [UpvotePulse](https://upvotepulse.com/) - Independent read-only Reddit public data API, keyword monitoring service with private Atom feeds and Slack, Discord, Telegram, and webhook alerts, and hosted MCP server.
 
 ---
 
