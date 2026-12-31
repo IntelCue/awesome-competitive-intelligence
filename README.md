@@ -48,6 +48,7 @@ Track changes to competitor websites, pricing pages, and product updates.
 - [Distill.io](https://distill.io) - Browser extension and app for page monitoring.
 - [Versionista](https://versionista.com) - Track changes across multiple pages.
 - [Fluxguard](https://fluxguard.com) - Website change monitoring for teams.
+- [Scoutlio](https://scoutlio.com) - Watches web pages such as pricing and product pages and sends an alert by email, Slack or webhook with a one-line summary of what changed.
 
 ---
 
