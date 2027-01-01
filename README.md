@@ -151,6 +151,7 @@ No-cost options for getting started with competitive intelligence.
 - [Urlcomp Clone Check](https://www.urlcomp.com/tools/clone-check) - Paste a product URL for clone difficulty and public pricing.
 
 ---
+- [Feedvote](https://feedvote.app) - Public customer feedback boards, roadmaps, and changelogs with RSS feeds and free tier.
 
 ## Templates
 
