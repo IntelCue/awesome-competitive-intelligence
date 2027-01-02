@@ -142,6 +142,7 @@ Monitor competitor hiring to understand strategy and investment areas.
 No-cost options for getting started with competitive intelligence.
 
 - [Google Alerts](https://google.com/alerts) - News and mention monitoring.
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Free directory comparing wholesale pricing, margins, and 5-point white-label leak audits across 90+ B2B SaaS platforms.
 - [BuiltWith (free tier)](https://builtwith.com) - Competitor tech stack lookup.
 - [Wappalyzer](https://wappalyzer.com) - Browser extension for tech detection.
 - [Wayback Machine](https://web.archive.org) - Historical website snapshots.
